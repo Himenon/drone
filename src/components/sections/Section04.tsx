@@ -46,7 +46,7 @@ export const Section04: React.FC = () => {
             <use href="#operator" x="100" y="175" />
             <path id="nosein_path" d="M 160 100 A 60 60 0 1 0 160 100.1" fill="none" stroke="none" />
               <g>
-                <use href="#drone" x="0" y="0" transform="rotate(180)" />
+                <use href="#drone" x="0" y="0" />
                 <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
                   <mpath href="#nosein_path" />
                 </animateMotion>

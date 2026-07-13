@@ -63,10 +63,13 @@ export const Section13: React.FC = () => {
             
               <path id="piro_alt" d="M 100 140 C 60 130, 140 110, 100 100 C 60 90, 140 70, 100 60" fill="none" stroke="none" />
               <g>
-                <use href="#drone" x="0" y="0" />
-                <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
+                <animateMotion dur="6s" repeatCount="indefinite">
                   <mpath href="#piro_alt" />
                 </animateMotion>
+                <g>
+                  <use href="#drone" x="0" y="0" />
+                  <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="2s" repeatCount="indefinite" />
+                </g>
               </g>
             </svg>
         </div>
