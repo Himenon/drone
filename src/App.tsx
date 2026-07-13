@@ -35,6 +35,9 @@ function App() {
               <tr><td>11. 直線移動</td><td>月　　日</td><td>分</td><td><div className="print-box"></div></td></tr>
               <tr><td>12. 斜め移動</td><td>月　　日</td><td>分</td><td><div className="print-box"></div></td></tr>
               <tr><td>13. ピルエット（高度変化）</td><td>月　　日</td><td>分</td><td><div className="print-box"></div></td></tr>
+              <tr><td>14. ジンバル操作（空撮基礎）</td><td>月　　日</td><td>分</td><td><div className="print-box"></div></td></tr>
+              <tr><td>15. 追跡（トラッキング）</td><td>月　　日</td><td>分</td><td><div className="print-box"></div></td></tr>
+              <tr><td>16. 自動飛行の手動再現</td><td>月　　日</td><td>分</td><td><div className="print-box"></div></td></tr>
             </tbody>
           </table>
         </div>
@@ -89,22 +92,26 @@ function App() {
             <p>1日1時間 × 5日間（計5時間）</p>
           </div>
           <div className="diagram">
-            <h4>【飛行計画図・コーン配置】</h4>
-            <svg viewBox="0 0 200 200" className="svg-diagram">
-              {/* 5m square -> 100px square (20px = 1m) */}
-              <rect x="50" y="50" width="100" height="100" fill="none" stroke="#3b82f6" strokeWidth="2" />
+            <h4>【飛行計画図 (国家資格基準 13m×5m)】</h4>
+            <svg viewBox="0 0 300 200" className="svg-diagram">
+              <rect x="20" y="50" width="260" height="100" fill="none" stroke="#3b82f6" strokeWidth="2" />
+              <circle cx="20" cy="50" r="4" fill="#3b82f6" />
+              <text x="10" y="45" fontSize="10">A</text>
+              <circle cx="280" cy="50" r="4" fill="#3b82f6" />
+              <text x="285" y="45" fontSize="10">B</text>
+              <circle cx="280" cy="150" r="4" fill="#3b82f6" />
+              <text x="285" y="165" fontSize="10">C</text>
+              <circle cx="20" cy="150" r="4" fill="#3b82f6" />
+              <text x="10" y="165" fontSize="10">D</text>
               
-              <circle cx="50" cy="50" r="4" fill="#3b82f6" />
-              <circle cx="150" cy="50" r="4" fill="#3b82f6" />
-              <circle cx="150" cy="150" r="4" fill="#3b82f6" />
-              <circle cx="50" cy="150" r="4" fill="#3b82f6" />
+              <line x1="20" y1="30" x2="280" y2="30" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="150" y="25" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 13m</text>
               
-              {/* Dimension lines */}
-              <line x1="50" y1="35" x2="150" y2="35" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
-              <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
-              
-              <line x1="35" y1="50" x2="35" y2="150" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
-              <text x="25" y="105" textAnchor="middle" fontSize="10" fill="#ef4444" transform="rotate(-90 25,105)">距離: 5m</text>
+              <line x1="295" y1="50" x2="295" y2="150" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="290" y="100" textAnchor="middle" fontSize="10" fill="#ef4444" transform="rotate(-90 290,100)">距離: 5m</text>
+
+              <path d="M 20 60 L 20 140" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" strokeDasharray="4,4" />
+              <text x="65" y="100" textAnchor="middle" fontSize="10" fill="#f97316">機首は常に進行方向</text>
             </svg>
           </div>
         </div>
@@ -128,16 +135,19 @@ function App() {
             <p>1日1時間 × 7日間（計7時間）</p>
           </div>
           <div className="diagram">
-            <h4>【飛行計画図・コーン配置】</h4>
+            <h4>【飛行計画図 (国家資格基準 5m円×2)】</h4>
             <svg viewBox="0 0 250 150" className="svg-diagram">
-              <path d="M 125 75 C 125 25, 25 25, 25 75 C 25 125, 125 125, 125 75 C 125 25, 225 25, 225 75 C 225 125, 125 125, 125 75 Z" fill="none" stroke="#3b82f6" strokeWidth="2" />
+              <circle cx="75" cy="75" r="50" fill="none" stroke="#3b82f6" strokeWidth="2" />
+              <circle cx="175" cy="75" r="50" fill="none" stroke="#3b82f6" strokeWidth="2" />
               <circle cx="75" cy="75" r="4" fill="#f97316" />
               <circle cx="125" cy="75" r="4" fill="#3b82f6" />
               <circle cx="175" cy="75" r="4" fill="#f97316" />
-              <line x1="75" y1="135" x2="125" y2="135" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
-              <text x="100" y="130" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
-              <line x1="125" y1="135" x2="175" y2="135" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
-              <text x="150" y="130" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
+              <line x1="25" y1="135" x2="125" y2="135" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="75" y="145" textAnchor="middle" fontSize="10" fill="#ef4444">直径: 5m</text>
+              <line x1="125" y1="135" x2="225" y2="135" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="175" y="145" textAnchor="middle" fontSize="10" fill="#ef4444">直径: 5m</text>
+              <path d="M 125 75 A 50 50 0 0 1 75 25" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 125 75 A 50 50 0 0 0 175 25" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
             </svg>
           </div>
         </div>
@@ -237,15 +247,21 @@ function App() {
             <p>1日1時間 × 5日間（計5時間）</p>
           </div>
           <div className="diagram">
-            <h4>【飛行計画図・コーン配置】</h4>
+            <h4>【飛行計画図 (国家資格基準 横移動)】</h4>
             <svg viewBox="0 0 300 150" className="svg-diagram">
               <rect x="30" y="50" width="30" height="30" fill="none" stroke="#10b981" strokeWidth="2" />
-              <text x="45" y="40" textAnchor="middle" fontSize="10">離陸 (1x1m)</text>
-              <rect x="240" y="50" width="30" height="30" fill="none" stroke="#ef4444" strokeWidth="2" />
-              <text x="255" y="40" textAnchor="middle" fontSize="10">着陸 (1x1m)</text>
-              <path d="M 60 65 Q 150 20 240 65" fill="none" stroke="#3b82f6" strokeWidth="2" strokeDasharray="4,4" markerEnd="url(#arrow)" />
+              <text x="45" y="40" textAnchor="middle" fontSize="10">離陸・着陸点</text>
+              
+              <rect x="240" y="50" width="30" height="30" fill="none" stroke="#eab308" strokeWidth="2" strokeDasharray="2,2" />
+              <text x="255" y="40" textAnchor="middle" fontSize="10">折り返し点</text>
+              
+              <path d="M 60 55 L 240 55" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 240 75 L 60 75" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
+              
               <line x1="45" y1="100" x2="255" y2="100" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
-              <text x="150" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 10m</text>
+              <text x="150" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">横移動: 規定の距離</text>
+              
+              <text x="150" y="120" textAnchor="middle" fontSize="10" fill="#f97316">※機首は常に正面(前)を向けたまま横移動</text>
             </svg>
           </div>
         </div>
@@ -516,6 +532,97 @@ function App() {
             <iframe width="320" height="180" src="https://www.youtube.com/embed/f5OZ6ZxtcWc?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
             <iframe width="320" height="180" src="https://www.youtube.com/embed/tjvxVtuhCSQ?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
             <iframe width="320" height="180" src="https://www.youtube.com/embed/ZNc0c53lnIQ?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>14. ジンバル操作 (Gimbal Operation)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容（空撮向け）</h3>
+            <p>
+              国家資格講習とは異なり、空撮では「ジンバル（カメラ）操作」が伴います。
+              ドローンを上下させながら、被写体に合わせてジンバルを上下に動かす「ドローニー」などの基礎となる操作です。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              被写体を画面の中心に捉え続けたまま、滑らかに機体を上昇・後退させること。
+              <strong>カクつきのない映像が撮れるまで反復</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 2日間</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図（ドローニー）】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <path d="M 50 150 L 150 50" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
+              <line x1="140" y1="50" x2="50" y2="140" stroke="#f97316" strokeWidth="1" strokeDasharray="2,2" />
+              <circle cx="40" cy="160" r="5" fill="#10b981" />
+              <text x="40" y="180" textAnchor="middle" fontSize="10">被写体</text>
+              <text x="140" y="40" textAnchor="middle" fontSize="10">上昇・後退</text>
+              <text x="100" y="100" textAnchor="middle" fontSize="10" fill="#f97316" transform="rotate(-45 100,100)">カメラは常に被写体へ</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>15. 追跡 (Tracking)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容（空撮向け）</h3>
+            <p>
+              歩行者や自転車などの動く被写体に速度を合わせ、一定の距離と画角を保ったまま追従します。
+              自動追跡機能を使わず、手動で滑らかな追跡（前後・左右）を行うことで、自然でダイナミックな映像表現を身につけます。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              被写体を追いかけながら、画面の中心から外さずに滑らかに追従すること。
+              <strong>自動追跡と見間違えるレベルの滑らかさを目指す</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 3日間</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図（追跡）】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <path d="M 40 100 C 80 80, 120 120, 160 100" fill="none" stroke="#10b981" strokeWidth="2" strokeDasharray="4,4" markerEnd="url(#arrow)" />
+              <text x="100" y="90" textAnchor="middle" fontSize="10" fill="#10b981">被写体の動き</text>
+              <path d="M 40 150 C 80 130, 120 170, 160 150" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
+              <text x="100" y="140" textAnchor="middle" fontSize="10" fill="#3b82f6">ドローンの追従</text>
+              <line x1="100" y1="100" x2="100" y2="150" stroke="#f97316" strokeWidth="1" strokeDasharray="2,2" />
+              <text x="120" y="125" textAnchor="middle" fontSize="10" fill="#f97316">一定の距離</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>16. 自動飛行の手動再現 (Manual Auto-Flight)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容（空撮向け）</h3>
+            <p>
+              最新ドローンに搭載されている自動撮影機能（ドローニー、ロケット、サークルなど）の動きを、あえて手動操作で完全再現する練習です。
+              これにより複雑な複合舵の感覚を養い、どんな現場でも応用できる高度な操縦技術を身につけます。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              自動飛行モードの映像と見比べ、遜色のない滑らかなカメラワークと機体制御ができているか確認すること。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 3日間</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図（ロケット）】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <circle cx="100" cy="150" r="10" fill="#10b981" />
+              <text x="100" y="170" textAnchor="middle" fontSize="10">被写体</text>
+              <line x1="100" y1="130" x2="100" y2="40" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
+              <line x1="90" y1="80" x2="100" y2="150" stroke="#f97316" strokeWidth="1" strokeDasharray="2,2" />
+              <text x="135" y="85" textAnchor="middle" fontSize="10">垂直上昇 (真下撮影)</text>
+            </svg>
           </div>
         </div>
       </section>
