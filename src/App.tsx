@@ -5,22 +5,21 @@ function App() {
     <div className="book-container">
       <header className="book-header">
         <h1>無人航空機 操縦練習テキスト</h1>
-        <p className="subtitle">二等無人航空機操縦士 実地試験対応</p>
+        <p className="subtitle">二等無人航空機操縦士 実地試験・基礎練習対応</p>
       </header>
 
       <section className="practice-section page-break">
-        <h2>1. ホバリング (Hovering)</h2>
+        <h2>1. 離着陸とホバリング (Takeoff, Landing & Hovering)</h2>
         <div className="content-grid">
           <div className="description">
             <h3>練習内容</h3>
             <p>
-              機体を一定の高度（目線の高さ、約1.5m）と位置に保ち、静止させる基本中の基本です。
-              GPS等の位置安定機能（ビジョンセンサー等）をオフにした状態（ATTIモード相当）でも、風に流されず同じ位置に留まれるように修正舵を当て続けます。
+              機体を指定されたポイントから離陸させ、一定の高度（目線の高さ、約1.5m）まで上昇させて静止（ホバリング）します。
+              機首の向き（テールイン：機体の後ろから見る状態）を維持したまま、風に流されず同じ位置に留まります。終了時は滑らかに指定ポイントへ着陸します。
             </p>
             <h3>テスト方法・合格基準</h3>
             <p>
-              指定された範囲内（例えば半径1mの円内）で、<strong>連続して3分間、高度と位置を維持すること（5回連続成功）</strong>。<br/>
-              ※機体が枠外に出たり、高度が大きく変動した場合は不合格。
+              指定された範囲内（直径1mの円内）で、<strong>連続して3分間、高度と位置を維持して離着陸を完遂すること（5回連続成功）</strong>。
             </p>
             <h3>想定練習時間</h3>
             <p>1日30分 × 3日間（計1.5時間）</p>
@@ -28,10 +27,13 @@ function App() {
           <div className="diagram">
             <h4>【飛行計画図・コーン配置】</h4>
             <svg viewBox="0 0 200 200" className="svg-diagram">
-              <rect x="50" y="50" width="100" height="100" fill="none" stroke="#eab308" strokeWidth="2" strokeDasharray="5,5" />
+              {/* Scale: roughly 10px = 1m */}
+              <circle cx="100" cy="100" r="10" fill="none" stroke="#eab308" strokeWidth="2" strokeDasharray="2,2" />
               <circle cx="100" cy="100" r="4" fill="#3b82f6" />
-              <text x="100" y="40" textAnchor="middle" fontSize="12">減点区画（黄コーン）</text>
-              <text x="100" y="115" textAnchor="middle" fontSize="12">機体</text>
+              <rect x="85" y="90" width="30" height="20" fill="none" stroke="#10b981" />
+              <text x="100" y="80" textAnchor="middle" fontSize="10">離着陸・ホバリング地点</text>
+              <line x1="85" y1="120" x2="115" y2="120" stroke="#ef4444" strokeWidth="1" />
+              <text x="100" y="132" textAnchor="middle" fontSize="10" fill="#ef4444">着陸枠: 1m x 1m</text>
             </svg>
           </div>
         </div>
@@ -45,13 +47,11 @@ function App() {
             <p>
               機首の向きを常に前方に保ったまま、四角形の経路を飛行します。
               前進、右移動、後進、左移動を組み合わせ、一定の高度（約1.5m）と速度で飛行します。
-              機首の向きが変わらないよう、ラダー操作に注意が必要です。
             </p>
             <h3>テスト方法・合格基準</h3>
             <p>
-              各辺の真上を正確に通過し、各頂点で機体を一時停止させること。
-              コースから外れず、<strong>連続で5周成功すること</strong>。<br/>
-              ※減点区画（イエローゾーン）への進入時は2秒以内に復帰すること。不合格区画（レッドゾーン）進入で即終了。
+              各辺（5m）の真上を正確に通過し、各頂点で機体を一時停止させること。
+              <strong>連続で5周成功すること</strong>。
             </p>
             <h3>想定練習時間</h3>
             <p>1日1時間 × 5日間（計5時間）</p>
@@ -59,18 +59,20 @@ function App() {
           <div className="diagram">
             <h4>【飛行計画図・コーン配置】</h4>
             <svg viewBox="0 0 200 200" className="svg-diagram">
-              <rect x="40" y="40" width="120" height="120" fill="none" stroke="#ef4444" strokeWidth="2" />
-              <rect x="60" y="60" width="80" height="80" fill="none" stroke="#eab308" strokeWidth="2" strokeDasharray="4,4" />
-              <rect x="80" y="80" width="40" height="40" fill="none" stroke="#3b82f6" strokeWidth="3" />
+              {/* 5m square -> 100px square (20px = 1m) */}
+              <rect x="50" y="50" width="100" height="100" fill="none" stroke="#3b82f6" strokeWidth="2" />
               
-              <circle cx="80" cy="80" r="3" fill="#3b82f6" />
-              <circle cx="120" cy="80" r="3" fill="#3b82f6" />
-              <circle cx="120" cy="120" r="3" fill="#3b82f6" />
-              <circle cx="80" cy="120" r="3" fill="#3b82f6" />
+              <circle cx="50" cy="50" r="4" fill="#3b82f6" />
+              <circle cx="150" cy="50" r="4" fill="#3b82f6" />
+              <circle cx="150" cy="150" r="4" fill="#3b82f6" />
+              <circle cx="50" cy="150" r="4" fill="#3b82f6" />
               
-              <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#ef4444">不合格区画</text>
-              <text x="100" y="55" textAnchor="middle" fontSize="10" fill="#eab308">減点区画</text>
-              <text x="100" y="105" textAnchor="middle" fontSize="10" fill="#3b82f6">正常ルート (青コーン)</text>
+              {/* Dimension lines */}
+              <line x1="50" y1="35" x2="150" y2="35" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
+              
+              <line x1="35" y1="50" x2="35" y2="150" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="25" y="105" textAnchor="middle" fontSize="10" fill="#ef4444" transform="rotate(-90 25,105)">距離: 5m</text>
             </svg>
           </div>
         </div>
@@ -82,42 +84,112 @@ function App() {
           <div className="description">
             <h3>練習内容</h3>
             <p>
-              機首を常に進行方向に向けながら、直径約5mの円を2つ組み合わせた「8の字」のコースを飛行します。
-              エルロン（左右移動）とラダー（旋回）の同時操作（当て舵）が必須となり、機体が外に膨らまないように制御します。
+              機首を常に進行方向に向けながら、円を2つ組み合わせた「8の字」のコースを飛行します。
+              エルロン（左右）とラダー（旋回）の同時操作が必須となり、機体が外に膨らまないように制御します。
             </p>
             <h3>テスト方法・合格基準</h3>
             <p>
               高度を一定（約1.5m）に保ち、滑らかな円を描くこと。
-              <strong>連続で3回（2周を1セットとして）、コースを逸脱せずに成功すること</strong>。<br/>
-              ※視線を機体ではなく、進行方向の少し先を見るのがコツです。
+              <strong>連続で3回（2周を1セットとして）成功すること</strong>。
             </p>
             <h3>想定練習時間</h3>
             <p>1日1時間 × 7日間（計7時間）</p>
           </div>
           <div className="diagram">
             <h4>【飛行計画図・コーン配置】</h4>
-            <svg viewBox="0 0 200 150" className="svg-diagram">
-              <path d="M 100 75 C 100 25, 40 25, 40 75 C 40 125, 100 125, 100 75 C 100 25, 160 25, 160 75 C 160 125, 100 125, 100 75 Z" fill="none" stroke="#3b82f6" strokeWidth="3" />
-              <circle cx="70" cy="75" r="3" fill="#f97316" />
-              <circle cx="130" cy="75" r="3" fill="#f97316" />
-              <text x="100" y="145" textAnchor="middle" fontSize="10">中心コーンを回るように8の字を描く</text>
+            <svg viewBox="0 0 250 150" className="svg-diagram">
+              {/* Radius 2.5m -> 50px (20px = 1m). Diameter 5m -> 100px. Two circles. Centers at x=75 and x=175. Center cone at x=125 */}
+              <path d="M 125 75 C 125 25, 25 25, 25 75 C 25 125, 125 125, 125 75 C 125 25, 225 25, 225 75 C 225 125, 125 125, 125 75 Z" fill="none" stroke="#3b82f6" strokeWidth="2" />
+              
+              <circle cx="75" cy="75" r="4" fill="#f97316" />
+              <circle cx="125" cy="75" r="4" fill="#3b82f6" />
+              <circle cx="175" cy="75" r="4" fill="#f97316" />
+              
+              <line x1="75" y1="135" x2="125" y2="135" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="100" y="130" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
+              
+              <line x1="125" y1="135" x2="175" y2="135" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="150" y="130" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
             </svg>
           </div>
         </div>
       </section>
 
       <section className="practice-section page-break">
-        <h2>4. 異常事態における飛行 (ATTIモード飛行)</h2>
+        <h2>4. ノーズインサークル (Nose-in Circle)</h2>
         <div className="content-grid">
           <div className="description">
             <h3>練習内容</h3>
             <p>
-              GNSS（GPS等）やビジョンセンサーによる位置安定機能が失われた状態（ATTIモード）を想定した練習です。
-              風の影響をダイレクトに受けるため、機体が流される方向と逆方向に細かく舵を打ち続ける必要があります。
+              中心にある目標物（コーン）に常に機首（ノーズ）を向けた状態で、円を描くように飛行します。
+              ラダーで中心を向き続けながら、エルロンで横移動を行う高度な複合操作が必要です。
             </p>
             <h3>テスト方法・合格基準</h3>
             <p>
-              ATTIモードの状態で、ホバリングから指定された地点への移動、そして正確な着陸を行うこと。
+              中心のコーンから一定の距離（半径3m）と高度を保ち、滑らかに1周すること。
+              時計回り・反時計回りそれぞれ<strong>連続で3回成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 5日間（計5時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図・コーン配置】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <circle cx="100" cy="100" r="60" fill="none" stroke="#3b82f6" strokeWidth="2" />
+              <circle cx="100" cy="100" r="5" fill="#f97316" />
+              
+              <line x1="100" y1="100" x2="160" y2="100" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="130" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">半径: 3m</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>5. ピルエットホバリング (Pirouette Hovering)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              一定の位置と高度でホバリングしながら、機体をその場で360度回転（ピルエット）させます。
+              風がある場合、機首の向きが変わるにつれて修正舵の打つ方向が変わるため、どの向きでも瞬時に機体を制御できる能力が求められます。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              指定された円内（直径2m）に留まり、高度を変えずに360度回転すること。
+              <strong>左右両方向で5回ずつ連続成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 3日間（計3時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図・コーン配置】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <circle cx="100" cy="100" r="40" fill="none" stroke="#eab308" strokeWidth="2" strokeDasharray="4,4" />
+              <circle cx="100" cy="100" r="5" fill="#3b82f6" />
+              
+              <line x1="60" y1="100" x2="140" y2="100" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="100" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">直径: 2m</text>
+              
+              <path d="M 80 70 A 30 30 0 0 1 120 70" fill="none" stroke="#10b981" strokeWidth="2" markerEnd="url(#arrow)" />
+              <text x="100" y="60" textAnchor="middle" fontSize="10" fill="#10b981">その場で回転</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>6. 異常事態における飛行 (ATTIモード飛行)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              GPSやビジョンセンサーによる位置安定機能がオフ（ATTIモード等）の状態で、指定地点間の移動と着陸を行います。
+              風の影響で機体が流されるため、常に細かく修正舵を打ち続ける必要があります。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              ATTIモードの状態で、ホバリングから10m先の指定地点への移動、そして正確な着陸を行うこと。
               <strong>連続で5回、指定枠内への着陸を成功させること</strong>。
             </p>
             <h3>想定練習時間</h3>
@@ -125,20 +197,17 @@ function App() {
           </div>
           <div className="diagram">
             <h4>【飛行計画図・コーン配置】</h4>
-            <svg viewBox="0 0 200 150" className="svg-diagram">
-              <rect x="20" y="60" width="40" height="40" fill="none" stroke="#10b981" strokeWidth="2" />
-              <text x="40" y="85" textAnchor="middle" fontSize="12">離陸</text>
+            <svg viewBox="0 0 300 150" className="svg-diagram">
+              <rect x="30" y="50" width="30" height="30" fill="none" stroke="#10b981" strokeWidth="2" />
+              <text x="45" y="40" textAnchor="middle" fontSize="10">離陸 (1x1m)</text>
               
-              <rect x="140" y="60" width="40" height="40" fill="none" stroke="#ef4444" strokeWidth="2" />
-              <text x="160" y="85" textAnchor="middle" fontSize="12">着陸</text>
+              <rect x="240" y="50" width="30" height="30" fill="none" stroke="#ef4444" strokeWidth="2" />
+              <text x="255" y="40" textAnchor="middle" fontSize="10">着陸 (1x1m)</text>
               
-              <path d="M 60 80 Q 100 40 140 80" fill="none" stroke="#3b82f6" strokeWidth="2" strokeDasharray="4,4" markerEnd="url(#arrow)" />
+              <path d="M 60 65 Q 150 20 240 65" fill="none" stroke="#3b82f6" strokeWidth="2" strokeDasharray="4,4" markerEnd="url(#arrow)" />
               
-              <defs>
-                <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
-                  <path d="M0,0 L0,6 L9,3 z" fill="#3b82f6" />
-                </marker>
-              </defs>
+              <line x1="45" y1="100" x2="255" y2="100" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="150" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 10m</text>
             </svg>
           </div>
         </div>
@@ -148,10 +217,19 @@ function App() {
         <h3>引用・参考資料</h3>
         <ul>
           <li>国土交通省: <a href="https://www.mlit.go.jp/" target="_blank" rel="noreferrer">無人航空機操縦士実地試験実施基準 および 実施細則</a></li>
-          <li>各種ドローンスクール・教習所が公開している実地試験対策解説（YouTube等）</li>
+          <li>JSBプロフェッショナルドローンスクール: <a href="https://pro-drone.jp/practice-menu/" target="_blank" rel="noreferrer">ドローンの練習メニュー</a></li>
         </ul>
-        <p className="note">※本テキストは試験対策の参考用です。受験前には必ず国土交通省の最新の実施細則をご確認ください。</p>
+        <p className="note">※本テキストは試験対策の参考用です。実際の試験距離や基準は、受験前に必ず最新の実施細則をご確認ください。</p>
       </footer>
+      
+      {/* Required for SVG markers */}
+      <svg width="0" height="0" style={{ position: 'absolute' }}>
+        <defs>
+          <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+            <path d="M0,1 L5,3 L0,5 Z" fill="currentColor" />
+          </marker>
+        </defs>
+      </svg>
     </div>
   );
 }
