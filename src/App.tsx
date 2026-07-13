@@ -319,6 +319,133 @@ function App() {
         </div>
       </section>
 
+      <section className="practice-section page-break">
+        <h2>10. 距離感覚 (Sense of Distance)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              機体を前方に離し、遠近感が掴みにくい状態から正確に元の位置（または指定位置）まで戻す練習です。
+              ドローンは離れるほど位置関係が分かりにくくなるため、周囲の背景や目視の感覚を養います。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              10m先のコーンまで前進し、そのまま後進して離陸地点（1m枠内）に正確に着陸すること。
+              <strong>連続5回成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日30分 × 2日間（計1時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図・コーン配置】</h4>
+            <svg viewBox="0 0 300 150" className="svg-diagram">
+              <rect x="50" y="50" width="20" height="20" fill="none" stroke="#10b981" strokeWidth="2" />
+              <circle cx="250" cy="60" r="5" fill="#f97316" />
+              <path d="M 70 55 L 240 55" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 240 65 L 70 65" fill="none" stroke="#3b82f6" strokeWidth="2" strokeDasharray="4,4" markerEnd="url(#arrow)" />
+              <line x1="60" y1="90" x2="250" y2="90" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="155" y="85" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 10m</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>11. 直線移動 (Linear Movement)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              高度を一定に保ちながら、前後（エレベーター）および左右（エルロン）の直線上を真っ直ぐ移動します。
+              風に流されず、完全に一直線を描くように微細な修正舵を当て続けます。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              10mの直線を、指定された一定速度でブレずに飛行すること。前後・左右それぞれ<strong>往復3回ずつ成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 2日間（計2時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図・コーン配置】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <line x1="100" y1="20" x2="100" y2="180" stroke="#eab308" strokeWidth="1" strokeDasharray="2,2" />
+              <line x1="20" y1="100" x2="180" y2="100" stroke="#eab308" strokeWidth="1" strokeDasharray="2,2" />
+              <circle cx="100" cy="100" r="5" fill="#3b82f6" />
+              <path d="M 100 100 L 100 40" fill="none" stroke="#10b981" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 100 100 L 160 100" fill="none" stroke="#10b981" strokeWidth="2" markerEnd="url(#arrow)" />
+              <line x1="100" y1="110" x2="160" y2="110" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="130" y="125" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 10m</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>12. 斜め移動 (Diagonal Movement)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              機首を前方に向けたまま、エレベーター（前後）とエルロン（左右）を同時に同じ割合で打ち、斜め45度方向へ直進します。
+              2つの舵を正確に同調させないと、直線ではなくカーブを描いてしまうため、指先の繊細なコントロールが必要です。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              四角形の対角線（約10m）を、機首を真っ直ぐ保ったまま一直線に飛行すること。
+              <strong>各対角線を往復3回ずつ成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 3日間（計3時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図・コーン配置】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <rect x="50" y="50" width="100" height="100" fill="none" stroke="#eab308" strokeWidth="1" strokeDasharray="2,2" />
+              <circle cx="50" cy="150" r="4" fill="#f97316" />
+              <circle cx="150" cy="50" r="4" fill="#f97316" />
+              <path d="M 50 150 L 140 60" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
+              <line x1="50" y1="165" x2="150" y2="65" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="110" y="120" textAnchor="middle" fontSize="10" fill="#ef4444" transform="rotate(-45 110,120)">距離: 約10m</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>13. ピルエット（高度変化） (Pirouette with Altitude Change)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              機体をその場で360度回転（ピルエット）させながら、同時にスロットルを操作して一定のペースで上昇または下降を行います。
+              回転による視界の変化に惑わされず、滑らかに高度を変える複合操作です。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              機体を回転させながら、高度1.5mから4.5mまで上昇し、再び1.5mまで下降すること。
+              <strong>軸をブラさずに上昇・下降を連続3往復成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 4日間（計4時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図（側面イメージ）】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <line x1="20" y1="160" x2="180" y2="160" stroke="#10b981" strokeWidth="2" />
+              <text x="100" y="175" textAnchor="middle" fontSize="10" fill="#10b981">地面 (Ground)</text>
+              
+              <path d="M 100 140 C 60 130, 140 110, 100 100 C 60 90, 140 70, 100 60" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
+              <circle cx="100" cy="140" r="4" fill="#f97316" />
+              
+              <line x1="160" y1="140" x2="160" y2="60" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="150" y="100" textAnchor="end" fontSize="10" fill="#ef4444">高度変化: 3m</text>
+              <text x="50" y="100" textAnchor="middle" fontSize="10" fill="#3b82f6">回転しながら</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
       <footer className="book-footer page-break">
         <h3>引用・参考資料</h3>
         <ul>
