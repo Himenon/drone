@@ -30,19 +30,15 @@ export const Section02: React.FC = () => {
               stroke="#2563eb"
               strokeWidth="2"
             />
-            <circle cx="20" cy="50" r="4" fill="#2563eb" />
             <text x="10" y="45" fontSize="12" fontWeight="bold">
               A
             </text>
-            <circle cx="280" cy="50" r="4" fill="#2563eb" />
             <text x="285" y="45" fontSize="12" fontWeight="bold">
               B
             </text>
-            <circle cx="280" cy="150" r="4" fill="#2563eb" />
             <text x="285" y="165" fontSize="12" fontWeight="bold">
               C
             </text>
-            <circle cx="20" cy="150" r="4" fill="#2563eb" />
             <text x="10" y="165" fontSize="12" fontWeight="bold">
               D
             </text>
@@ -96,7 +92,14 @@ export const Section02: React.FC = () => {
             </text>
 
             <use href="#operator" x="150" y="175" />
-          </svg>
+            <path id="sq_path" d="M 20 150 L 20 50 L 280 50 L 280 150 Z" fill="none" stroke="none" />
+              <g>
+                <use href="#drone" x="0" y="0" />
+                <animateMotion dur="8s" repeatCount="indefinite" rotate="0">
+                  <mpath href="#sq_path" />
+                </animateMotion>
+              </g>
+            </svg>
         </div>
       </div>
     </section>

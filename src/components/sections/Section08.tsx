@@ -64,7 +64,14 @@ export const Section08: React.FC = () => {
             </text>
 
             <use href="#operator" x="100" y="175" />
-          </svg>
+            <path id="vert_path" d="M 140 100 A 40 40 0 0 0 60 100 A 40 40 0 0 0 140 100" fill="none" stroke="none" />
+              <g>
+                <use href="#drone" x="0" y="0" />
+                <animateMotion dur="6s" repeatCount="indefinite" rotate="0">
+                  <mpath href="#vert_path" />
+                </animateMotion>
+              </g>
+            </svg>
         </div>
       </div>
       <div className="video-container no-print">

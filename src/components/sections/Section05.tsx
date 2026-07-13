@@ -34,7 +34,10 @@ export const Section05: React.FC = () => {
               strokeWidth="2"
               strokeDasharray="4,4"
             />
-            <circle cx="100" cy="100" r="5" fill="#2563eb" />
+            <g transform="translate(100 100)">
+                <use href="#drone" x="0" y="0" />
+                <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3s" repeatCount="indefinite" />
+              </g>
             <line
               x1="60"
               y1="100"

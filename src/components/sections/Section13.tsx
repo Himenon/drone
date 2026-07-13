@@ -60,7 +60,15 @@ export const Section13: React.FC = () => {
             </text>
 
             <use href="#operator" x="100" y="175" />
-          </svg>
+            
+              <path id="piro_alt" d="M 100 140 C 60 130, 140 110, 100 100 C 60 90, 140 70, 100 60" fill="none" stroke="none" />
+              <g>
+                <use href="#drone" x="0" y="0" />
+                <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
+                  <mpath href="#piro_alt" />
+                </animateMotion>
+              </g>
+            </svg>
         </div>
       </div>
       <div className="video-container no-print">

@@ -28,6 +28,7 @@ export const Section04: React.FC = () => {
           <svg viewBox="0 0 200 200" className="svg-diagram">
             <circle cx="100" cy="100" r="60" fill="none" stroke="#2563eb" strokeWidth="2" />
             <circle cx="100" cy="100" r="5" fill="#c2410c" />
+              
             <line
               x1="100"
               y1="100"
@@ -43,7 +44,14 @@ export const Section04: React.FC = () => {
             </text>
 
             <use href="#operator" x="100" y="175" />
-          </svg>
+            <path id="nosein_path" d="M 160 100 A 60 60 0 1 0 160 100.1" fill="none" stroke="none" />
+              <g>
+                <use href="#drone" x="0" y="0" transform="rotate(180)" />
+                <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
+                  <mpath href="#nosein_path" />
+                </animateMotion>
+              </g>
+            </svg>
         </div>
       </div>
     </section>

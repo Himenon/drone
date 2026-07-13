@@ -59,7 +59,11 @@ export const Section14: React.FC = () => {
             </text>
 
             <use href="#operator" x="100" y="175" />
-          </svg>
+            <g>
+                <use href="#drone" x="100" y="100" transform="rotate(-45 100 100)" />
+                <animateTransform attributeName="transform" type="translate" values="0,0; 50,-50; 0,0" dur="6s" repeatCount="indefinite" />
+              </g>
+            </svg>
         </div>
       </div>
     </section>

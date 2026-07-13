@@ -26,7 +26,7 @@ export const Section03: React.FC = () => {
             <circle cx="75" cy="75" r="50" fill="none" stroke="#2563eb" strokeWidth="2" />
             <circle cx="175" cy="75" r="50" fill="none" stroke="#2563eb" strokeWidth="2" />
             <circle cx="75" cy="75" r="4" fill="#c2410c" />
-            <circle cx="125" cy="75" r="4" fill="#2563eb" />
+            
             <circle cx="175" cy="75" r="4" fill="#c2410c" />
             <line
               x1="25"
@@ -77,7 +77,14 @@ export const Section03: React.FC = () => {
             />
 
             <use href="#operator" x="125" y="150" />
-          </svg>
+            <path id="fig8_path" d="M 125 75 A 50 50 0 0 0 25 75 A 50 50 0 0 0 125 75 A 50 50 0 0 1 225 75 A 50 50 0 0 1 125 75" fill="none" stroke="none" />
+              <g>
+                <use href="#drone" x="0" y="0" transform="rotate(90)" />
+                <animateMotion dur="8s" repeatCount="indefinite" rotate="auto">
+                  <mpath href="#fig8_path" />
+                </animateMotion>
+              </g>
+            </svg>
         </div>
       </div>
       <div className="video-container no-print">

@@ -35,10 +35,6 @@ export const Section07: React.FC = () => {
               strokeWidth="2"
               strokeDasharray="4,4"
             />
-            <circle cx="50" cy="50" r="4" fill="#2563eb" />
-            <circle cx="150" cy="50" r="4" fill="#2563eb" />
-            <circle cx="150" cy="150" r="4" fill="#2563eb" />
-            <circle cx="50" cy="150" r="4" fill="#2563eb" />
             <path
               d="M 40 50 A 10 10 0 0 1 50 40"
               fill="none"
@@ -82,7 +78,16 @@ export const Section07: React.FC = () => {
             </text>
 
             <use href="#operator" x="100" y="175" />
-          </svg>
+            <g transform="translate(50 150)">
+                <use href="#drone" x="0" y="0" />
+                <animateTransform attributeName="transform" type="translate" 
+                  values="0,0; 0,-100; 100,-100; 100,0; 0,0" 
+                  keyTimes="0; 0.25; 0.5; 0.75; 1" dur="8s" repeatCount="indefinite" additive="sum" />
+                <animateTransform attributeName="transform" type="rotate" 
+                  values="0; 0; 90; 90; 180; 180; 270; 270; 360; 360" 
+                  keyTimes="0; 0.2; 0.25; 0.45; 0.5; 0.7; 0.75; 0.95; 1; 1" dur="8s" repeatCount="indefinite" additive="sum" />
+              </g>
+            </svg>
         </div>
       </div>
     </section>

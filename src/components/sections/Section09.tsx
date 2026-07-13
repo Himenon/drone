@@ -51,7 +51,15 @@ export const Section09: React.FC = () => {
             </text>
 
             <use href="#operator" x="100" y="175" />
-          </svg>
+            
+              <path id="spiral_path" d="M 100 150 C 180 150, 180 50, 100 50 C 30 50, 30 130, 100 130 C 150 130, 150 70, 100 70" fill="none" stroke="none" />
+              <g>
+                <use href="#drone" x="0" y="0" transform="rotate(90)" />
+                <animateMotion dur="8s" repeatCount="indefinite" rotate="auto">
+                  <mpath href="#spiral_path" />
+                </animateMotion>
+              </g>
+            </svg>
         </div>
       </div>
       <div className="video-container no-print">

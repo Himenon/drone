@@ -49,7 +49,11 @@ export const Section16: React.FC = () => {
               垂直上昇 (真下撮影)
             </text>
             <use href="#operator" x="100" y="185" />
-          </svg>
+            <g>
+                <use href="#drone" x="100" y="130" />
+                <animateTransform attributeName="transform" type="translate" values="0,0; 0,-90; 0,0" dur="5s" repeatCount="indefinite" />
+              </g>
+            </svg>
         </div>
       </div>
     </section>

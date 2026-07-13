@@ -41,7 +41,10 @@ export const Section11: React.FC = () => {
               strokeWidth="1"
               strokeDasharray="2,2"
             />
-            <circle cx="100" cy="100" r="5" fill="#2563eb" />
+            <g>
+                <use href="#drone" x="100" y="100" />
+                <animateTransform attributeName="transform" type="translate" values="0,0; 60,0; 0,0; -40,0; 0,0" dur="8s" repeatCount="indefinite" />
+              </g>
             <path
               d="M 100 100 L 100 40"
               fill="none"

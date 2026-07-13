@@ -65,7 +65,11 @@ export const Section10: React.FC = () => {
             </text>
 
             <use href="#operator" x="100" y="175" />
-          </svg>
+            <g>
+                <use href="#drone" x="100" y="100" />
+                <animateTransform attributeName="transform" type="translate" values="0,0; 0,-60; 0,0" dur="5s" repeatCount="indefinite" />
+              </g>
+            </svg>
         </div>
       </div>
       <div className="video-container no-print">

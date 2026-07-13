@@ -37,7 +37,10 @@ export const Section01: React.FC = () => {
               strokeWidth="2"
               strokeDasharray="2,2"
             />
-            <circle cx="100" cy="100" r="4" fill="#2563eb" />
+            <g>
+                <use href="#drone" x="100" y="100" />
+                <animateTransform attributeName="transform" type="translate" values="0,0; 0,-15; 0,0" dur="4s" repeatCount="indefinite" />
+              </g>
             <rect x="85" y="90" width="30" height="20" fill="none" stroke="#059669" />
             <text x="100" y="80" textAnchor="middle" fontSize="12" fontWeight="bold">
               離着陸・ホバリング地点

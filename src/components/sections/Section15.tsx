@@ -74,7 +74,15 @@ export const Section15: React.FC = () => {
             </text>
 
             <use href="#operator" x="100" y="175" />
-          </svg>
+            
+              <path id="track_path" d="M 40 150 C 80 130, 120 170, 160 150" fill="none" stroke="none" />
+              <g>
+                <use href="#drone" x="0" y="0" transform="rotate(90)" />
+                <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
+                  <mpath href="#track_path" />
+                </animateMotion>
+              </g>
+            </svg>
         </div>
       </div>
     </section>
