@@ -135,6 +135,30 @@ h4 {
   font-weight: bold;
 }
 
+.video-container {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--border);
+}
+
+.video-container h4 {
+  text-align: left;
+  margin-bottom: 15px;
+  color: var(--text-light);
+}
+
+.videos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.videos iframe {
+  border: none;
+  border-radius: 8px;
+  max-width: 100%;
+}
+
 /* =========================================
    Print Styles (A4 Optimization)
    ========================================= */

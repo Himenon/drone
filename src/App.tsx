@@ -98,19 +98,22 @@ function App() {
           <div className="diagram">
             <h4>【飛行計画図・コーン配置】</h4>
             <svg viewBox="0 0 250 150" className="svg-diagram">
-              {/* Radius 2.5m -> 50px (20px = 1m). Diameter 5m -> 100px. Two circles. Centers at x=75 and x=175. Center cone at x=125 */}
               <path d="M 125 75 C 125 25, 25 25, 25 75 C 25 125, 125 125, 125 75 C 125 25, 225 25, 225 75 C 225 125, 125 125, 125 75 Z" fill="none" stroke="#3b82f6" strokeWidth="2" />
-              
               <circle cx="75" cy="75" r="4" fill="#f97316" />
               <circle cx="125" cy="75" r="4" fill="#3b82f6" />
               <circle cx="175" cy="75" r="4" fill="#f97316" />
-              
               <line x1="75" y1="135" x2="125" y2="135" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="100" y="130" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
-              
               <line x1="125" y1="135" x2="175" y2="135" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="150" y="130" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
             </svg>
+          </div>
+        </div>
+        <div className="video-container no-print">
+          <h4>参考動画（8の字 水平）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/rg3gIoeAMaU?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/ACul4JpoOK4?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
           </div>
         </div>
       </section>
@@ -137,7 +140,6 @@ function App() {
             <svg viewBox="0 0 200 200" className="svg-diagram">
               <circle cx="100" cy="100" r="60" fill="none" stroke="#3b82f6" strokeWidth="2" />
               <circle cx="100" cy="100" r="5" fill="#f97316" />
-              
               <line x1="100" y1="100" x2="160" y2="100" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="130" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">半径: 3m</text>
             </svg>
@@ -167,13 +169,20 @@ function App() {
             <svg viewBox="0 0 200 200" className="svg-diagram">
               <circle cx="100" cy="100" r="40" fill="none" stroke="#eab308" strokeWidth="2" strokeDasharray="4,4" />
               <circle cx="100" cy="100" r="5" fill="#3b82f6" />
-              
               <line x1="60" y1="100" x2="140" y2="100" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="100" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">直径: 2m</text>
-              
               <path d="M 80 70 A 30 30 0 0 1 120 70" fill="none" stroke="#10b981" strokeWidth="2" markerEnd="url(#arrow)" />
               <text x="100" y="60" textAnchor="middle" fontSize="10" fill="#10b981">その場で回転</text>
             </svg>
+          </div>
+        </div>
+        <div className="video-container no-print">
+          <h4>参考動画（ピルエット 水平）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/rXDfLnnCCcg?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/zmXGRnWfc6Y?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/c5bZBLWDNjQ?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/k-BMWGkohz8?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
           </div>
         </div>
       </section>
@@ -200,12 +209,9 @@ function App() {
             <svg viewBox="0 0 300 150" className="svg-diagram">
               <rect x="30" y="50" width="30" height="30" fill="none" stroke="#10b981" strokeWidth="2" />
               <text x="45" y="40" textAnchor="middle" fontSize="10">離陸 (1x1m)</text>
-              
               <rect x="240" y="50" width="30" height="30" fill="none" stroke="#ef4444" strokeWidth="2" />
               <text x="255" y="40" textAnchor="middle" fontSize="10">着陸 (1x1m)</text>
-              
               <path d="M 60 65 Q 150 20 240 65" fill="none" stroke="#3b82f6" strokeWidth="2" strokeDasharray="4,4" markerEnd="url(#arrow)" />
-              
               <line x1="45" y1="100" x2="255" y2="100" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="150" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 10m</text>
             </svg>
@@ -234,17 +240,14 @@ function App() {
             <h4>【飛行計画図・コーン配置】</h4>
             <svg viewBox="0 0 200 200" className="svg-diagram">
               <rect x="50" y="50" width="100" height="100" fill="none" stroke="#3b82f6" strokeWidth="2" strokeDasharray="4,4" />
-              
               <circle cx="50" cy="50" r="4" fill="#3b82f6" />
               <circle cx="150" cy="50" r="4" fill="#3b82f6" />
               <circle cx="150" cy="150" r="4" fill="#3b82f6" />
               <circle cx="50" cy="150" r="4" fill="#3b82f6" />
-              
               <path d="M 40 50 A 10 10 0 0 1 50 40" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
               <path d="M 150 40 A 10 10 0 0 1 160 50" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
               <path d="M 160 150 A 10 10 0 0 1 150 160" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
               <path d="M 50 160 A 10 10 0 0 1 40 150" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
-              
               <line x1="50" y1="35" x2="150" y2="35" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
             </svg>
@@ -274,15 +277,21 @@ function App() {
             <svg viewBox="0 0 200 200" className="svg-diagram">
               <line x1="20" y1="160" x2="180" y2="160" stroke="#10b981" strokeWidth="2" />
               <text x="100" y="175" textAnchor="middle" fontSize="10" fill="#10b981">地面 (Ground)</text>
-              
               <circle cx="100" cy="90" r="50" fill="none" stroke="#3b82f6" strokeWidth="2" />
-              
               <line x1="100" y1="40" x2="100" y2="140" stroke="#ef4444" strokeWidth="1" strokeDasharray="2,2" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="120" y="95" textAnchor="start" fontSize="10" fill="#ef4444">直径: 5m</text>
-              
               <line x1="45" y1="160" x2="45" y2="140" stroke="#6b7280" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="40" y="152" textAnchor="end" fontSize="10" fill="#6b7280">最低高度: 1.5m</text>
             </svg>
+          </div>
+        </div>
+        <div className="video-container no-print">
+          <h4>参考動画（サークル 垂直）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/iSZs-z63tAI?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/MFo0I_pmEKs?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/XV7ZJsZzlD8?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/LzzOlvhHHGk?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
           </div>
         </div>
       </section>
@@ -309,12 +318,16 @@ function App() {
             <svg viewBox="0 0 200 200" className="svg-diagram">
               <path d="M 100 150 C 180 150, 180 50, 100 50 C 30 50, 30 130, 100 130 C 150 130, 150 70, 100 70" fill="none" stroke="#3b82f6" strokeWidth="2" />
               <circle cx="100" cy="100" r="3" fill="#f97316" />
-              
               <line x1="100" y1="100" x2="150" y2="100" stroke="#ef4444" strokeWidth="1" strokeDasharray="2,2" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="125" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">半径: 3m</text>
-              
               <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#10b981">※1周につき高度2m変化 (螺旋状)</text>
             </svg>
+          </div>
+        </div>
+        <div className="video-container no-print">
+          <h4>参考動画（サークル 高度変化）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/-zUuVnviG2M?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
           </div>
         </div>
       </section>
@@ -348,6 +361,13 @@ function App() {
             </svg>
           </div>
         </div>
+        <div className="video-container no-print">
+          <h4>参考動画（距離感覚）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/JNJ8Bw7Wp68?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/tmhMmHjdnAQ?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+          </div>
+        </div>
       </section>
 
       <section className="practice-section page-break">
@@ -377,6 +397,13 @@ function App() {
               <line x1="100" y1="110" x2="160" y2="110" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="130" y="125" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 10m</text>
             </svg>
+          </div>
+        </div>
+        <div className="video-container no-print">
+          <h4>参考動画（直線移動）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/6ZZY5emzTGs?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/V1uVD0bpGg8?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
           </div>
         </div>
       </section>
@@ -410,6 +437,14 @@ function App() {
             </svg>
           </div>
         </div>
+        <div className="video-container no-print">
+          <h4>参考動画（斜め移動）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/4o8AXPJwkS8?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/b7NFHL9TW4o?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/F3qh7BYIwCg?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+          </div>
+        </div>
       </section>
 
       <section className="practice-section page-break">
@@ -434,14 +469,21 @@ function App() {
             <svg viewBox="0 0 200 200" className="svg-diagram">
               <line x1="20" y1="160" x2="180" y2="160" stroke="#10b981" strokeWidth="2" />
               <text x="100" y="175" textAnchor="middle" fontSize="10" fill="#10b981">地面 (Ground)</text>
-              
               <path d="M 100 140 C 60 130, 140 110, 100 100 C 60 90, 140 70, 100 60" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
               <circle cx="100" cy="140" r="4" fill="#f97316" />
-              
               <line x1="160" y1="140" x2="160" y2="60" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="150" y="100" textAnchor="end" fontSize="10" fill="#ef4444">高度変化: 3m</text>
               <text x="50" y="100" textAnchor="middle" fontSize="10" fill="#3b82f6">回転しながら</text>
             </svg>
+          </div>
+        </div>
+        <div className="video-container no-print">
+          <h4>参考動画（ピルエット 高度変化）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/mowNRtSoPwg?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/f5OZ6ZxtcWc?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/tjvxVtuhCSQ?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/ZNc0c53lnIQ?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
           </div>
         </div>
       </section>
