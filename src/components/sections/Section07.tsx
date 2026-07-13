@@ -1,0 +1,44 @@
+import React from 'react';
+
+export const Section07: React.FC = () => {
+  return (
+    <section className="practice-section page-break">
+      <h2>7. フォーポイントスクエア (Four-Point Square)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              四角形の各頂点（4つのポイント）で機体を完全に静止させ、次の進行方向へ機首を90度旋回（ラダー操作）させてから前進する飛行を繰り返します。
+              直進飛行と正確な旋回、そしてピタッと止まる制動操作の複合練習です。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              各頂点（5m間隔）で正確に一時停止し、機首を進行方向に向けた上でコースを外れずに飛行すること。
+              <strong>連続で3周成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 3日間（計3時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図・コーン配置】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <rect x="50" y="50" width="100" height="100" fill="none" stroke="#2563eb" strokeWidth="2" strokeDasharray="4,4" />
+              <circle cx="50" cy="50" r="4" fill="#2563eb" />
+              <circle cx="150" cy="50" r="4" fill="#2563eb" />
+              <circle cx="150" cy="150" r="4" fill="#2563eb" />
+              <circle cx="50" cy="150" r="4" fill="#2563eb" />
+              <path d="M 40 50 A 10 10 0 0 1 50 40" fill="none" stroke="#c2410c" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 150 40 A 10 10 0 0 1 160 50" fill="none" stroke="#c2410c" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 160 150 A 10 10 0 0 1 150 160" fill="none" stroke="#c2410c" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 50 160 A 10 10 0 0 1 40 150" fill="none" stroke="#c2410c" strokeWidth="2" markerEnd="url(#arrow)" />
+              <line x1="50" y1="35" x2="150" y2="35" stroke="#dc2626" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="100" y="30" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#dc2626">距離: 5m</text>
+            
+              <use href="#operator" x="100" y="175" />
+            </svg>
+          </div>
+        </div>
+      
+    </section>
+  );
+};

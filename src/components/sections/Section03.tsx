@@ -1,0 +1,51 @@
+import React from 'react';
+
+export const Section03: React.FC = () => {
+  return (
+    <section className="practice-section page-break">
+      <h2>3. 8の字飛行 (Figure 8 Flight)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              機首を常に進行方向に向けながら、円を2つ組み合わせた「8の字」のコースを飛行します。
+              エルロン（左右）とラダー（旋回）の同時操作が必須となり、機体が外に膨らまないように制御します。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              高度を一定（約1.5m）に保ち、滑らかな円を描くこと。
+              <strong>連続で3回（2周を1セットとして）成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 7日間（計7時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図 (国家資格基準 5m円×2)】</h4>
+            <svg viewBox="0 0 250 170" className="svg-diagram">
+              <circle cx="75" cy="75" r="50" fill="none" stroke="#2563eb" strokeWidth="2" />
+              <circle cx="175" cy="75" r="50" fill="none" stroke="#2563eb" strokeWidth="2" />
+              <circle cx="75" cy="75" r="4" fill="#c2410c" />
+              <circle cx="125" cy="75" r="4" fill="#2563eb" />
+              <circle cx="175" cy="75" r="4" fill="#c2410c" />
+              <line x1="25" y1="135" x2="125" y2="135" stroke="#dc2626" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="75" y="145" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#dc2626">直径: 5m</text>
+              <line x1="125" y1="135" x2="225" y2="135" stroke="#dc2626" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="175" y="145" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#dc2626">直径: 5m</text>
+              <path d="M 125 75 A 50 50 0 0 0 75 25" fill="none" stroke="#c2410c" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 125 75 A 50 50 0 0 1 175 25" fill="none" stroke="#c2410c" strokeWidth="2" markerEnd="url(#arrow)" />
+            
+              <use href="#operator" x="125" y="150" />
+            </svg>
+          </div>
+        </div>
+        <div className="video-container no-print">
+          <h4>参考動画（8の字 水平）</h4>
+          <div className="videos">
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/rg3gIoeAMaU?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+            <iframe width="320" height="180" src="https://www.youtube.com/embed/ACul4JpoOK4?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+          </div>
+        </div>
+      
+    </section>
+  );
+};
