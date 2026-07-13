@@ -213,6 +213,112 @@ function App() {
         </div>
       </section>
 
+      <section className="practice-section page-break">
+        <h2>7. フォーポイントスクエア (Four-Point Square)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              四角形の各頂点（4つのポイント）で機体を完全に静止させ、次の進行方向へ機首を90度旋回（ラダー操作）させてから前進する飛行を繰り返します。
+              直進飛行と正確な旋回、そしてピタッと止まる制動操作の複合練習です。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              各頂点（5m間隔）で正確に一時停止し、機首を進行方向に向けた上でコースを外れずに飛行すること。
+              <strong>連続で3周成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 3日間（計3時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図・コーン配置】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <rect x="50" y="50" width="100" height="100" fill="none" stroke="#3b82f6" strokeWidth="2" strokeDasharray="4,4" />
+              
+              <circle cx="50" cy="50" r="4" fill="#3b82f6" />
+              <circle cx="150" cy="50" r="4" fill="#3b82f6" />
+              <circle cx="150" cy="150" r="4" fill="#3b82f6" />
+              <circle cx="50" cy="150" r="4" fill="#3b82f6" />
+              
+              <path d="M 40 50 A 10 10 0 0 1 50 40" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 150 40 A 10 10 0 0 1 160 50" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 160 150 A 10 10 0 0 1 150 160" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
+              <path d="M 50 160 A 10 10 0 0 1 40 150" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
+              
+              <line x1="50" y1="35" x2="150" y2="35" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>8. サークル（垂直） (Vertical Circle)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              機首を一定に向けたまま、スロットル（上昇・下降）とエレベーターまたはエルロン（前後・左右）を同時に操作し、空中に垂直な円（観覧車のような軌道）を描きます。
+              高度変化と水平移動を滑らかに同調させる高度なスロットルワークが求められます。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              直径5mの垂直な円を、速度を一定に保ちながら滑らかに描くこと。
+              <strong>時計回り・反時計回りそれぞれ連続3周成功すること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 5日間（計5時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図（側面図）】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <line x1="20" y1="160" x2="180" y2="160" stroke="#10b981" strokeWidth="2" />
+              <text x="100" y="175" textAnchor="middle" fontSize="10" fill="#10b981">地面 (Ground)</text>
+              
+              <circle cx="100" cy="90" r="50" fill="none" stroke="#3b82f6" strokeWidth="2" />
+              
+              <line x1="100" y1="40" x2="100" y2="140" stroke="#ef4444" strokeWidth="1" strokeDasharray="2,2" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="120" y="95" textAnchor="start" fontSize="10" fill="#ef4444">直径: 5m</text>
+              
+              <line x1="45" y1="160" x2="45" y2="140" stroke="#6b7280" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="40" y="152" textAnchor="end" fontSize="10" fill="#6b7280">最低高度: 1.5m</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section className="practice-section page-break">
+        <h2>9. サークル（高度変化） (Spiral / Circle with Altitude Change)</h2>
+        <div className="content-grid">
+          <div className="description">
+            <h3>練習内容</h3>
+            <p>
+              円を描く水平方向の旋回（サークル飛行）を行いながら、同時に一定のペースで上昇または下降を行います（螺旋軌道）。
+              エルロン、エレベーター、ラダーに加えてスロットルの4舵すべてを同時に、かつ一定量で操作し続ける最高難度の練習です。
+            </p>
+            <h3>テスト方法・合格基準</h3>
+            <p>
+              半径3mの円を描きながら、1周につき高度を2m変化（上昇または下降）させること。
+              <strong>上昇で2周、下降で2周を滑らかに連続成功させること</strong>。
+            </p>
+            <h3>想定練習時間</h3>
+            <p>1日1時間 × 7日間（計7時間）</p>
+          </div>
+          <div className="diagram">
+            <h4>【飛行計画図（鳥瞰図イメージ）】</h4>
+            <svg viewBox="0 0 200 200" className="svg-diagram">
+              <path d="M 100 150 C 180 150, 180 50, 100 50 C 30 50, 30 130, 100 130 C 150 130, 150 70, 100 70" fill="none" stroke="#3b82f6" strokeWidth="2" />
+              <circle cx="100" cy="100" r="3" fill="#f97316" />
+              
+              <line x1="100" y1="100" x2="150" y2="100" stroke="#ef4444" strokeWidth="1" strokeDasharray="2,2" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
+              <text x="125" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">半径: 3m</text>
+              
+              <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#10b981">※1周につき高度2m変化 (螺旋状)</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
       <footer className="book-footer page-break">
         <h3>引用・参考資料</h3>
         <ul>
