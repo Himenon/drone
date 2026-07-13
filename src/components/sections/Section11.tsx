@@ -1,46 +1,107 @@
-import React from 'react';
+import React from "react";
 
 export const Section11: React.FC = () => {
   return (
     <section className="practice-section page-break">
       <h2>11. 直線移動 (Linear Movement)</h2>
-        <div className="content-grid">
-          <div className="description">
-            <h3>練習内容</h3>
-            <p>
-              高度を一定に保ちながら、前後（エレベーター）および左右（エルロン）の直線上を真っ直ぐ移動します。
-              風に流されず、完全に一直線を描くように微細な修正舵を当て続けます。
-            </p>
-            <h3>テスト方法・合格基準</h3>
-            <p>
-              10mの直線を、指定された一定速度でブレずに飛行すること。前後・左右それぞれ<strong>往復3回ずつ成功すること</strong>。
-            </p>
-            <h3>想定練習時間</h3>
-            <p>1日1時間 × 2日間（計2時間）</p>
-          </div>
-          <div className="diagram">
-            <h4>【飛行計画図・コーン配置】</h4>
-            <svg viewBox="0 0 200 200" className="svg-diagram">
-              <line x1="100" y1="20" x2="100" y2="180" stroke="#eab308" strokeWidth="1" strokeDasharray="2,2" />
-              <line x1="20" y1="100" x2="180" y2="100" stroke="#eab308" strokeWidth="1" strokeDasharray="2,2" />
-              <circle cx="100" cy="100" r="5" fill="#2563eb" />
-              <path d="M 100 100 L 100 40" fill="none" stroke="#059669" strokeWidth="2" markerEnd="url(#arrow)" />
-              <path d="M 100 100 L 160 100" fill="none" stroke="#059669" strokeWidth="2" markerEnd="url(#arrow)" />
-              <line x1="100" y1="110" x2="160" y2="110" stroke="#dc2626" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
-              <text x="130" y="125" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#dc2626">距離: 10m</text>
-            
-              <use href="#operator" x="150" y="175" />
-            </svg>
-          </div>
+      <div className="content-grid">
+        <div className="description">
+          <h3>練習内容</h3>
+          <p>
+            高度を一定に保ちながら、前後（エレベーター）および左右（エルロン）の直線上を真っ直ぐ移動します。
+          </p>
+          <p>風に流されず、完全に一直線を描くように微細な修正舵を当て続けます。</p>
+          <h3>テスト方法</h3>
+          <p>10mの直線を、指定された一定速度でブレずに飛行すること。前後・左右それぞれ</p>
+          <h3>合格基準</h3>
+          <p>
+            <strong>往復3回ずつ成功すること</strong>。
+          </p>
+          <h3>想定練習時間</h3>
+          <p>1日1時間 × 2日間（計2時間）</p>
         </div>
-        <div className="video-container no-print">
-          <h4>参考動画（直線移動）</h4>
-          <div className="videos">
-            <iframe width="320" height="180" src="https://www.youtube.com/embed/6ZZY5emzTGs?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
-            <iframe width="320" height="180" src="https://www.youtube.com/embed/V1uVD0bpGg8?feature=oembed" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
-          </div>
+        <div className="diagram">
+          <h4>【飛行計画図・コーン配置】</h4>
+          <svg viewBox="0 0 200 200" className="svg-diagram">
+            <line
+              x1="100"
+              y1="20"
+              x2="100"
+              y2="180"
+              stroke="#eab308"
+              strokeWidth="1"
+              strokeDasharray="2,2"
+            />
+            <line
+              x1="20"
+              y1="100"
+              x2="180"
+              y2="100"
+              stroke="#eab308"
+              strokeWidth="1"
+              strokeDasharray="2,2"
+            />
+            <circle cx="100" cy="100" r="5" fill="#2563eb" />
+            <path
+              d="M 100 100 L 100 40"
+              fill="none"
+              stroke="#059669"
+              strokeWidth="2"
+              markerEnd="url(#arrow)"
+            />
+            <path
+              d="M 100 100 L 160 100"
+              fill="none"
+              stroke="#059669"
+              strokeWidth="2"
+              markerEnd="url(#arrow)"
+            />
+            <line
+              x1="100"
+              y1="110"
+              x2="160"
+              y2="110"
+              stroke="#dc2626"
+              strokeWidth="1"
+              markerEnd="url(#arrow)"
+              markerStart="url(#arrow)"
+            />
+            <text
+              x="130"
+              y="125"
+              textAnchor="middle"
+              fontSize="12"
+              fontWeight="bold"
+              fill="#dc2626"
+            >
+              距離: 10m
+            </text>
+
+            <use href="#operator" x="150" y="175" />
+          </svg>
         </div>
-      
+      </div>
+      <div className="video-container no-print">
+        <h4>参考動画（直線移動）</h4>
+        <div className="videos">
+          <iframe
+            width="320"
+            height="180"
+            src="https://www.youtube.com/embed/6ZZY5emzTGs?feature=oembed"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          ></iframe>
+          <iframe
+            width="320"
+            height="180"
+            src="https://www.youtube.com/embed/V1uVD0bpGg8?feature=oembed"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          ></iframe>
+        </div>
+      </div>
     </section>
   );
 };
