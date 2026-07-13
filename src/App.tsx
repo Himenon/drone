@@ -1,6 +1,7 @@
 import "./index.css";
 import { Checklist } from "./components/Checklist";
 import { OperatorDefs } from "./components/OperatorDefs";
+import { Glossary } from "./components/Glossary";
 import { Section01 } from "./components/sections/Section01";
 import { Section02 } from "./components/sections/Section02";
 import { Section03 } from "./components/sections/Section03";
@@ -44,6 +45,8 @@ function App() {
       <Section14 />
       <Section15 />
       <Section16 />
+      
+      <Glossary />
 
       <footer className="book-footer page-break">
         <h3>引用・参考資料</h3>

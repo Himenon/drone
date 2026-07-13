@@ -3,17 +3,17 @@ import React from "react";
 export const Section06: React.FC = () => {
   return (
     <section className="practice-section page-break">
-      <h2>6. 異常事態における飛行 (ATTIモード飛行)</h2>
+      <h2>6. 異常事態における飛行</h2>
       <div className="content-grid">
         <div className="description">
           <h3>練習内容</h3>
           <p>
-            GPSやビジョンセンサーによる位置安定機能がオフ（ATTIモード等）の状態で、指定地点間の移動と着陸を行います。
+            衛星測位システムやビジョンセンサーによる位置安定機能がオフ（アッティモード等）の状態で、指定地点間の移動と着陸を行います。
           </p>
           <p>風の影響で機体が流されるため、常に細かく修正舵を打ち続ける必要があります。</p>
           <h3>テスト方法</h3>
           <p>
-            ATTIモードの状態で、ホバリングから10m先の指定地点への移動、そして正確な着陸を行うこと。
+            アッティモードの状態で、ホバリングから10m先の指定地点への移動、そして正確な着陸を行うこと。
           </p>
           <h3>合格基準</h3>
           <p>

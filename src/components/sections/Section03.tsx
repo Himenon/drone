@@ -3,7 +3,7 @@ import React from "react";
 export const Section03: React.FC = () => {
   return (
     <section className="practice-section page-break">
-      <h2>3. 8の字飛行 (Figure 8 Flight)</h2>
+      <h2>3. 8の字飛行</h2>
       <div className="content-grid">
         <div className="description">
           <h3>練習内容</h3>

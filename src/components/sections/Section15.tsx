@@ -3,7 +3,7 @@ import React from "react";
 export const Section15: React.FC = () => {
   return (
     <section className="practice-section page-break">
-      <h2>15. 追跡 (Tracking)</h2>
+      <h2>15. 追跡</h2>
       <div className="content-grid">
         <div className="description">
           <h3>練習内容（空撮向け）</h3>

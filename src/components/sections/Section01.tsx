@@ -3,7 +3,7 @@ import React from "react";
 export const Section01: React.FC = () => {
   return (
     <section className="practice-section page-break">
-      <h2>1. 離着陸とホバリング (Takeoff, Landing & Hovering)</h2>
+      <h2>1. 離着陸とホバリング</h2>
       <div className="content-grid">
         <div className="description">
           <h3>練習内容</h3>
@@ -51,7 +51,7 @@ export const Section01: React.FC = () => {
               fontWeight="bold"
               fill="#dc2626"
             >
-              着陸枠: 1m x 1m
+              着陸枠: 1m × 1m
             </text>
 
             <use href="#operator" x="100" y="175" />

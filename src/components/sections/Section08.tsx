@@ -3,7 +3,7 @@ import React from "react";
 export const Section08: React.FC = () => {
   return (
     <section className="practice-section page-break">
-      <h2>8. サークル（垂直） (Vertical Circle)</h2>
+      <h2>8. サークル（垂直）</h2>
       <div className="content-grid">
         <div className="description">
           <h3>練習内容</h3>
@@ -32,7 +32,7 @@ export const Section08: React.FC = () => {
               fontWeight="bold"
               fill="#059669"
             >
-              地面 (Ground)
+              地面
             </text>
             <circle cx="100" cy="90" r="50" fill="none" stroke="#2563eb" strokeWidth="2" />
             <line

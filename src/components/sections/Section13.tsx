@@ -3,7 +3,7 @@ import React from "react";
 export const Section13: React.FC = () => {
   return (
     <section className="practice-section page-break">
-      <h2>13. ピルエット（高度変化） (Pirouette with Altitude Change)</h2>
+      <h2>13. ピルエット（高度変化）</h2>
       <div className="content-grid">
         <div className="description">
           <h3>練習内容</h3>
@@ -32,7 +32,7 @@ export const Section13: React.FC = () => {
               fontWeight="bold"
               fill="#059669"
             >
-              地面 (Ground)
+              地面
             </text>
             <path
               d="M 100 140 C 60 130, 140 110, 100 100 C 60 90, 140 70, 100 60"

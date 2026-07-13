@@ -59,7 +59,7 @@ export const Checklist: React.FC = () => {
               </td>
             </tr>
             <tr>
-              <td>6. 異常事態における飛行 (ATTI)</td>
+              <td>6. 異常事態における飛行</td>
               <td>月　　日</td>
               <td>分</td>
               <td>
