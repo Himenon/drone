@@ -69,6 +69,8 @@ function App() {
               <text x="100" y="80" textAnchor="middle" fontSize="10">離着陸・ホバリング地点</text>
               <line x1="85" y1="120" x2="115" y2="120" stroke="#ef4444" strokeWidth="1" />
               <text x="100" y="132" textAnchor="middle" fontSize="10" fill="#ef4444">着陸枠: 1m x 1m</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -112,6 +114,8 @@ function App() {
 
               <path d="M 20 60 L 20 140" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" strokeDasharray="4,4" />
               <text x="65" y="100" textAnchor="middle" fontSize="10" fill="#f97316">機首は常に進行方向</text>
+            
+              <use href="#operator" x="150" y="185" />
             </svg>
           </div>
         </div>
@@ -136,7 +140,7 @@ function App() {
           </div>
           <div className="diagram">
             <h4>【飛行計画図 (国家資格基準 5m円×2)】</h4>
-            <svg viewBox="0 0 250 150" className="svg-diagram">
+            <svg viewBox="0 0 250 170" className="svg-diagram">
               <circle cx="75" cy="75" r="50" fill="none" stroke="#3b82f6" strokeWidth="2" />
               <circle cx="175" cy="75" r="50" fill="none" stroke="#3b82f6" strokeWidth="2" />
               <circle cx="75" cy="75" r="4" fill="#f97316" />
@@ -148,6 +152,8 @@ function App() {
               <text x="175" y="145" textAnchor="middle" fontSize="10" fill="#ef4444">直径: 5m</text>
               <path d="M 125 75 A 50 50 0 0 1 75 25" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
               <path d="M 125 75 A 50 50 0 0 0 175 25" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
+            
+              <use href="#operator" x="125" y="160" />
             </svg>
           </div>
         </div>
@@ -184,6 +190,8 @@ function App() {
               <circle cx="100" cy="100" r="5" fill="#f97316" />
               <line x1="100" y1="100" x2="160" y2="100" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="130" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">半径: 3m</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -215,6 +223,8 @@ function App() {
               <text x="100" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">直径: 2m</text>
               <path d="M 80 70 A 30 30 0 0 1 120 70" fill="none" stroke="#10b981" strokeWidth="2" markerEnd="url(#arrow)" />
               <text x="100" y="60" textAnchor="middle" fontSize="10" fill="#10b981">その場で回転</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -248,7 +258,7 @@ function App() {
           </div>
           <div className="diagram">
             <h4>【飛行計画図 (国家資格基準 横移動)】</h4>
-            <svg viewBox="0 0 300 150" className="svg-diagram">
+            <svg viewBox="0 0 300 170" className="svg-diagram">
               <rect x="30" y="50" width="30" height="30" fill="none" stroke="#10b981" strokeWidth="2" />
               <text x="45" y="40" textAnchor="middle" fontSize="10">離陸・着陸点</text>
               
@@ -262,6 +272,8 @@ function App() {
               <text x="150" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">横移動: 規定の距離</text>
               
               <text x="150" y="120" textAnchor="middle" fontSize="10" fill="#f97316">※機首は常に正面(前)を向けたまま横移動</text>
+            
+              <use href="#operator" x="150" y="160" />
             </svg>
           </div>
         </div>
@@ -298,6 +310,8 @@ function App() {
               <path d="M 50 160 A 10 10 0 0 1 40 150" fill="none" stroke="#f97316" strokeWidth="2" markerEnd="url(#arrow)" />
               <line x1="50" y1="35" x2="150" y2="35" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 5m</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -330,6 +344,8 @@ function App() {
               <text x="120" y="95" textAnchor="start" fontSize="10" fill="#ef4444">直径: 5m</text>
               <line x1="45" y1="160" x2="45" y2="140" stroke="#6b7280" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="40" y="152" textAnchor="end" fontSize="10" fill="#6b7280">最低高度: 1.5m</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -369,6 +385,8 @@ function App() {
               <line x1="100" y1="100" x2="150" y2="100" stroke="#ef4444" strokeWidth="1" strokeDasharray="2,2" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="125" y="95" textAnchor="middle" fontSize="10" fill="#ef4444">半径: 3m</text>
               <text x="100" y="30" textAnchor="middle" fontSize="10" fill="#10b981">※1周につき高度2m変化 (螺旋状)</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -406,6 +424,8 @@ function App() {
               <path d="M 240 65 L 70 65" fill="none" stroke="#3b82f6" strokeWidth="2" strokeDasharray="4,4" markerEnd="url(#arrow)" />
               <line x1="60" y1="90" x2="250" y2="90" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="155" y="85" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 10m</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -444,6 +464,8 @@ function App() {
               <path d="M 100 100 L 160 100" fill="none" stroke="#10b981" strokeWidth="2" markerEnd="url(#arrow)" />
               <line x1="100" y1="110" x2="160" y2="110" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="130" y="125" textAnchor="middle" fontSize="10" fill="#ef4444">距離: 10m</text>
+            
+              <use href="#operator" x="150" y="180" />
             </svg>
           </div>
         </div>
@@ -482,6 +504,8 @@ function App() {
               <path d="M 50 150 L 140 60" fill="none" stroke="#3b82f6" strokeWidth="2" markerEnd="url(#arrow)" />
               <line x1="50" y1="165" x2="150" y2="65" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="110" y="120" textAnchor="middle" fontSize="10" fill="#ef4444" transform="rotate(-45 110,120)">距離: 約10m</text>
+            
+              <use href="#operator" x="150" y="180" />
             </svg>
           </div>
         </div>
@@ -522,6 +546,8 @@ function App() {
               <line x1="160" y1="140" x2="160" y2="60" stroke="#ef4444" strokeWidth="1" markerEnd="url(#arrow)" markerStart="url(#arrow)" />
               <text x="150" y="100" textAnchor="end" fontSize="10" fill="#ef4444">高度変化: 3m</text>
               <text x="50" y="100" textAnchor="middle" fontSize="10" fill="#3b82f6">回転しながら</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -562,6 +588,8 @@ function App() {
               <text x="40" y="180" textAnchor="middle" fontSize="10">被写体</text>
               <text x="140" y="40" textAnchor="middle" fontSize="10">上昇・後退</text>
               <text x="100" y="100" textAnchor="middle" fontSize="10" fill="#f97316" transform="rotate(-45 100,100)">カメラは常に被写体へ</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -593,6 +621,8 @@ function App() {
               <text x="100" y="140" textAnchor="middle" fontSize="10" fill="#3b82f6">ドローンの追従</text>
               <line x1="100" y1="100" x2="100" y2="150" stroke="#f97316" strokeWidth="1" strokeDasharray="2,2" />
               <text x="120" y="125" textAnchor="middle" fontSize="10" fill="#f97316">一定の距離</text>
+            
+              <use href="#operator" x="100" y="180" />
             </svg>
           </div>
         </div>
@@ -639,6 +669,12 @@ function App() {
       {/* Required for SVG markers */}
       <svg width="0" height="0" style={{ position: 'absolute' }}>
         <defs>
+          <g id="operator">
+            <circle cx="0" cy="-12" r="6" fill="#475569" />
+            <path d="M -8 -2 Q 0 -8 8 -2 L 6 10 L -6 10 Z" fill="#475569" />
+            <rect x="-10" y="2" width="20" height="5" fill="#cbd5e1" rx="2" />
+            <text x="0" y="22" textAnchor="middle" fontSize="10" fill="#475569" fontWeight="bold">操縦者</text>
+          </g>
           <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
             <path d="M0,1 L5,3 L0,5 Z" fill="currentColor" />
           </marker>
