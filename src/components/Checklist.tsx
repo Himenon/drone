@@ -146,6 +146,14 @@ export const Checklist: React.FC = () => {
                 <div className="print-box"></div>
               </td>
             </tr>
+            <tr>
+              <td>17. 高度変化を伴うピルエットスクエア</td>
+              <td>月　　日</td>
+              <td>分</td>
+              <td>
+                <div className="print-box"></div>
+              </td>
+            </tr>
           </tbody>
         </table>
       </div>
