@@ -14,6 +14,14 @@ export const Section01: React.FC = () => {
             機首の向き（テールイン：機体の後ろから見る状態）を維持したまま、風に流されず同じ位置に留まります。
           </p>
           <p>終了時は滑らかに指定ポイントへ着陸します。</p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【上昇・下降】左スティックを上下に操作します。ホバリング時は両スティックから指を離すか、中央に保持します。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M -30 0 L -30 -15 M -35 -10 L -30 -15 L -25 -10" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -30 30 L -30 45 M -35 40 L -30 45 L -25 40" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>指定された範囲内（直径1mの円内）で、</p>
           <h3>合格基準</h3>

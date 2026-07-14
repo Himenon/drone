@@ -11,6 +11,14 @@ export const Section03: React.FC = () => {
           <p>
             エルロン（左右）とラダー（旋回）の同時操作が必須となり、機体が外に膨らまないように制御します。
           </p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【前進＋旋回】右スティックで前進（上）させながら、同時に左スティックを左右に倒してラダー（旋回）を当て、カーブを描きます。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M 30 0 L 30 -15 M 25 -10 L 30 -15 L 35 -10" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -45 15 L -60 15 M -55 10 L -60 15 L -55 20" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -15 15 L 0 15 M -5 10 L 0 15 L -5 20" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>高度を一定（約1.5m）に保ち、滑らかな円を描くこと。</p>
           <h3>合格基準</h3>

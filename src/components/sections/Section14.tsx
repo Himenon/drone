@@ -11,6 +11,14 @@ export const Section14: React.FC = () => {
           <p>
             ドローンを上下させながら、被写体に合わせてジンバルを上下に動かす「ドローニー」などの基礎となる操作です。
           </p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【ジンバルチルト】送信機左上のジンバルダイヤルを人差し指で回し、カメラの上下角（チルト）を操作します。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <text x="-65" y="-55" fontSize="10" fill="#ef4444" fontWeight="bold">ダイヤル操作</text>
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>被写体を画面の中心に捉え続けたまま、滑らかに機体を上昇・後退させること。</p>
           <h3>合格基準</h3>

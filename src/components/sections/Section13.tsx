@@ -11,6 +11,14 @@ export const Section13: React.FC = () => {
             機体をその場で360度回転（ピルエット）させながら、同時にスロットルを操作して一定のペースで上昇または下降を行います。
           </p>
           <p>回転による視界の変化に惑わされず、滑らかに高度を変える複合操作です。</p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【旋回＋上昇/下降】左スティックを斜めに倒す（上昇＋旋回、または下降＋旋回）だけの操作です。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M -45 0 L -55 -10 M -50 -10 L -55 -10 L -55 -5" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -15 0 L -5 -10 M -10 -10 L -5 -10 L -5 -5" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -45 30 L -55 40 M -50 40 L -55 40 L -55 35" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -15 30 L -5 40 M -10 40 L -5 40 L -5 35" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>機体を回転させながら、高度1.5mから4.5mまで上昇し、再び1.5mまで下降すること。</p>
           <h3>合格基準</h3>

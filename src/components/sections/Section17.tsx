@@ -13,6 +13,14 @@ export const Section17: React.FC = () => {
           <p>
             スロットル、ラダー、エレベーター、エルロンの4舵すべてを同時に滑らかに操作し、機体が均一に自転しながら直線移動と高度変化をこなす感覚を養います。
           </p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【4舵の同時制御】右スティック（前後左右の移動）、左スティック（旋回と高度変化）のすべてを同時に行います。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M 30 0 L 30 -15 M 25 -10 L 30 -15 L 35 -10" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 30 30 L 30 45 M 25 40 L 30 45 L 35 40" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 15 15 L 0 15 M 5 10 L 0 15 L 5 20" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 45 15 L 60 15 M 55 10 L 60 15 L 55 20" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -30 0 L -30 -15 M -35 -10 L -30 -15 L -25 -10" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -30 30 L -30 45 M -35 40 L -30 45 L -25 40" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -45 15 L -60 15 M -55 10 L -60 15 L -55 20" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -15 15 L 0 15 M -5 10 L 0 15 L -5 20" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>
             四角形の経路を飛行しながら、各辺の移動中に機体を均一に旋回（180度または360度）させます。さらに、指定された辺で高度を一定のペースで変化（例：1.5mから3.5mへ）させながら飛行すること。

@@ -13,6 +13,14 @@ export const Section05: React.FC = () => {
           <p>
             風がある場合、機首の向きが変わるにつれて修正舵の打つ方向が変わるため、どの向きでも瞬時に機体を制御できる能力が求められます。
           </p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【旋回のみ】左スティックを左右にのみ倒します。他の操作が混ざらないように注意します。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M -45 15 L -60 15 M -55 10 L -60 15 L -55 20" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -15 15 L 0 15 M -5 10 L 0 15 L -5 20" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>指定された円内（直径2m）に留まり、高度を変えずに360度回転すること。</p>
           <h3>合格基準</h3>

@@ -13,6 +13,14 @@ export const Section10: React.FC = () => {
           <p>
             ドローンは離れるほど位置関係が分かりにくくなるため、周囲の背景や目視の感覚を養います。
           </p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【前進・後進のみ】右スティックを上下に操作します。遠近感が掴みにくいため、慎重なスロットル管理が必要です。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M 30 0 L 30 -15 M 25 -10 L 30 -15 L 35 -10" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 30 30 L 30 45 M 25 40 L 30 45 L 35 40" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>10m先のコーンまで前進し、そのまま後進して離陸地点（1m枠内）に正確に着陸すること。</p>
           <h3>合格基準</h3>

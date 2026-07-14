@@ -13,6 +13,14 @@ export const Section12: React.FC = () => {
           <p>
             2つの舵を正確に同調させないと、直線ではなくカーブを描いてしまうため、指先の繊細なコントロールが必要です。
           </p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【斜め移動】右スティックを斜め（前＋左など）に倒し、そのまま角度をキープします。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M 15 0 L 5 -10 M 10 -10 L 5 -10 L 5 -5" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 45 0 L 55 -10 M 50 -10 L 55 -10 L 55 -5" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 15 30 L 5 40 M 10 40 L 5 40 L 5 35" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 45 30 L 55 40 M 50 40 L 55 40 L 55 35" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>四角形の対角線（約10m）を、機首を真っ直ぐ保ったまま一直線に飛行すること。</p>
           <h3>合格基準</h3>

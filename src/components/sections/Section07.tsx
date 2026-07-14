@@ -11,6 +11,14 @@ export const Section07: React.FC = () => {
             四角形の各頂点（4つのポイント）で機体を完全に静止させ、次の進行方向へ機首を90度旋回（ラダー操作）させてから前進する飛行を繰り返します。
           </p>
           <p>直進飛行と正確な旋回、そしてピタッと止まる制動操作の複合練習です。</p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【前進・停止・旋回】右スティック（前）で進み、停止後に左スティック（左右）で90度旋回します。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M 30 0 L 30 -15 M 25 -10 L 30 -15 L 35 -10" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -45 15 L -60 15 M -55 10 L -60 15 L -55 20" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M -15 15 L 0 15 M -5 10 L 0 15 L -5 20" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>
             各頂点（5m間隔）で正確に一時停止し、機首を進行方向に向けた上でコースを外れずに飛行すること。

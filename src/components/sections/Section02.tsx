@@ -9,6 +9,14 @@ export const Section02: React.FC = () => {
           <h3>練習内容</h3>
           <p>機首の向きを常に前方に保ったまま、四角形の経路を飛行します。</p>
           <p>前進、右移動、後進、左移動を組み合わせ、一定の高度（約1.5m）と速度で飛行します。</p>
+                    <h3>操作方法（モード2）</h3>
+          <p>【前後・左右移動】右スティックを前後左右に操作します。機首は常に一定方向（前）に向けたままです。</p>
+          <div className="controller-diagram" style={{ textAlign: "center", margin: "1rem 0" }}>
+            <svg viewBox="-80 -60 160 120" style={{ width: "160px", height: "120px", maxWidth: "100%" }}>
+              <use href="#rc-n3" x="0" y="0" />
+              <path d="M 30 0 L 30 -15 M 25 -10 L 30 -15 L 35 -10" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 30 30 L 30 45 M 25 40 L 30 45 L 35 40" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 15 15 L 0 15 M 5 10 L 0 15 L 5 20" stroke="#ef4444" strokeWidth="3" fill="none" /> <path d="M 45 15 L 60 15 M 55 10 L 60 15 L 55 20" stroke="#ef4444" strokeWidth="3" fill="none" />
+            </svg>
+          </div>
           <h3>テスト方法</h3>
           <p>各辺（5m）の真上を正確に通過し、各頂点で機体を一時停止させること。</p>
           <h3>合格基準</h3>
