@@ -37,7 +37,7 @@ export const Section05: React.FC = () => {
             <g transform="translate(100 100)">
               <g>
                 <use href="#drone" x="0" y="0" />
-                <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3s" repeatCount="indefinite" />
+                <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite" />
               </g>
             </g>
             <line

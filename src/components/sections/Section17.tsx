@@ -73,7 +73,7 @@ export const Section17: React.FC = () => {
               </animateMotion>
               <g>
                 <use href="#drone" x="0" y="0" />
-                <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="2s" repeatCount="indefinite" />
+                <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="1440 0 0" dur="12s" repeatCount="indefinite" />
               </g>
             </g>
           </svg>
